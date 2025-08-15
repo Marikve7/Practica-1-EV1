@@ -1,0 +1,14 @@
+h1 {
+    border: 4px dotted purple;
+    background-color: plum;
+    color: purple;
+}
+
+section {
+    border:3px double purple;
+    background-color: rgb(226, 203, 226);
+}
+
+h3 {
+    color: purple;
+}
